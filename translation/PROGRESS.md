@@ -1,9 +1,9 @@
 # Çeviri İlerleme Takibi (PROGRESS.md)
 
 **Aktif Branch:** `tr-work`  
-**Aktif Birim:** Kurulum tamamlandı — ilk çeviri (`Project Overview`) kullanıcı onayıyla başlayacak.  
+**Aktif Birim:** `preface` (`docs/tr/preface.md`) ve `code` (`docs/tr/guide/code.md`) — Giriş Paketinin kalan iki dosyası (sıradaki gün: 15 Ara Salı).  
 **Upstream Issue:** [datawhalechina/how-agentic#15](https://github.com/datawhalechina/how-agentic/issues/15) (açık, yanıt bekleniyor)  
-**Son Upstream Senkronu:** `upstream/main` başlangıç noktası (`V1.0.0` / kurulum anı)
+**Son Upstream Senkronu:** `upstream/main` (`aeb2757`)
 
 ## Durum Kodları
 
@@ -18,8 +18,8 @@
 
 | # | Slug | Bölüm (EN) | Kaynak (`zh`) | Referans (`en`) | Hedef (`tr`) | Durum | Not |
 |---|---|---|---|---|---|---|---|
-| 1 | `project` | Project Overview | `README.md` | `README_EN.md` | `README_TR.md` | `bekliyor` | Sıradaki ilk birim |
-| 2 | `preface` | Preface | `docs/zh/preface.md` | `docs/en/preface.md` | `docs/tr/preface.md` | `bekliyor` | |
+| 1 | `project` | Project Overview | `README.md` | `README_EN.md` | `README_TR.md` | `tamamlandi` | Dry-run + C1–C7 QA + insan onayı tamam (`2026-12-14`) |
+| 2 | `preface` | Preface | `docs/zh/preface.md` | `docs/en/preface.md` | `docs/tr/preface.md` | `bekliyor` | Sıradaki birim |
 | 3 | `code` | Companion Code | `code/README.md` | `docs/en/guide/code.md` | `docs/tr/guide/code.md` | `bekliyor` | |
 | 4 | `chapter01` | Ch. 1 Understanding Agents | `docs/zh/part01/chapter01.md` | `docs/en/part01/chapter01.md` | `docs/tr/part01/chapter01.md` | `bekliyor` | Eski deneme `~/how-agentic-tr/` altında arşiv |
 | 5 | `chapter02` | Ch. 2 Tools and Execution | `docs/zh/part01/chapter02.md` | `docs/en/part01/chapter02.md` | `docs/tr/part01/chapter02.md` | `bekliyor` | |
@@ -37,7 +37,8 @@
 
 *(Sonraki bölümlerde kesinleşip önceki tamamlanmış bölümleri etkileyen terim/stil güncellemeleri buraya eklenir.)*
 
-- Henüz yok.
+- **`Q-001` (`Agent Harness`) kararı:** Kesinleştiğinde `README_TR.md` içindeki 3 `Agent Harness` geçişi kilitli terimle hizalanacak.
+- **Çevrimiçi `/tr/` okuma linki:** Türkçe web sitesi yayına alındığında `README_TR.md` rozeti ve "Okuma seçenekleri" satırına `/tr/` linki eklenecek.
 
 ## Upstream Senkron Notları
 

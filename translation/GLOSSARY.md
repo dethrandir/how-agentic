@@ -50,11 +50,15 @@ Sözlük bölüm bölüm ilerledikçe büyür. Yalnızca **Kilitli Terimler** ba
 | 检索 / retrieval | erişim / arama | Bağlama göre: anlamsal arama (`语义检索`), bilgi erişimi |
 | 大语言模型 / LLM | büyük dil modeli (LLM) | İlk geçişte açılımlı, sonra `LLM` |
 | 策略 / strategy · policy | strateji / politika | **Bağlam kuralı:** Genel bağlamda **strateji**; yalnızca Ch.8 RL bağlamında **politika** |
+| 自进化智能体 / self-evolving agent | kendi kendine evrilen ajan | İlk geçişte: `kendi kendine evrilen ajanlar (Self-Evolving Agents)` |
+| 具身智能体 / embodied agent | bedenlenmiş ajan | İlk geçişte: `bedenlenmiş ajanlar (Embodied Agents)` (Türkçe literatürde yerleşik) |
+| 混合检索 / hybrid retrieval | hibrit arama | İlk geçişte: `hibrit arama (hybrid retrieval)` |
+| 重排 / reranking | yeniden sıralama | İlk geçişte: `yeniden sıralama (reranking)` |
 | Agentic (başlık / sıfat) | `Agentic RL` / ajan tabanlı · agentic | Özel başlıklarda `Agentic RL` korunur; sıfat olarak "ajansal" kullanılmaz, bağlama göre `ajan tabanlı` veya `agentic` |
 
 ### Katman 2 — İngilizce Korunanlar
 
-- `token`, `prompt`, `cache` (`KV cache`, `prefix cache`, `cache hit`), `fine-tuning` (`gözetimli fine-tuning (SFT)`), `embedding`, `sandbox`, `benchmark`, `checkpoint`, `latency`, `throughput`, `streaming`, `rollout`
+- `token`, `prompt`, `cache` (`KV cache`, `prefix cache`, `cache hit`), `fine-tuning` (`gözetimli fine-tuning (SFT)`), `embedding`, `sandbox`, `benchmark`, `checkpoint`, `latency`, `throughput`, `streaming`, `rollout`, `framework`, `container`, `fork`
 - `function calling`, `chat completion`
 - `MCP` (`MCP (Model Context Protocol)`), `RAG`, `Agent Skills`, `LLM`, `API`, `SDK`, `CLI`, `JSON`, `CI`
 - Model adları, ürün adları, dosya yolları, kod tanımlayıcıları

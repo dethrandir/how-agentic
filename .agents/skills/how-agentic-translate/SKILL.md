@@ -18,7 +18,18 @@ Herhangi bir çeviri veya denetim adımı yapmadan önce mutlaka şu dosyaları 
 
 Branch'in `tr-work` olduğunu doğrula. `main` branch'inde çeviri çalışması yapma.
 
-## Faz 1 — Analiz ve Ön Tarama
+## Mod ve Rol Ayrımı (Zorunlu)
+
+Bu skill iki farklı rolde çalışır; görev prompt'una göre hangi rolde olduğunu baştan belirle:
+
+- **Orkestratör modu** (kullanıcıyla doğrudan çalışan ana oturum): Faz 1 → Faz 2 (Çevirmen İşçi'yi CLI üzerinden çağırır) → Faz 3 (mekanik + çapraz model QA) → Faz 4 (insan okuması + kapanış) akışının tamamını yönetir.
+- **Çevirmen İşçi modu** (`opencode run ...` gibi CLI komutuyla alt görev olarak çağrıldığında): **Yalnızca Faz 2'yi yürütür.**
+  - Sadece istenen hedef çeviri dosyasını yazar ve temel yapı kontrolünü yapar.
+  - **Asla** Faz 3'ü (`agy` veya başka bir QA ajanı çağırmayı) başlatmaz — özyinelemeli ajan çağrısı yasaktır.
+  - `PROGRESS.md`, `GLOSSARY.md`, `QUERIES.md`, `site.json` dosyalarına dokunmaz; bulgularını yanıtındaki kısa raporda orkestratöre iletir.
+  - Faz 1 web terim araştırması orkestratör tarafından önden yapılır; işçi gereksiz web aramalarıyla zaman harcamaz.
+
+## Faz 1 — Analiz ve Ön Tarama (Orkestratör)
 
 Hedef bölümü (`docs/zh/...`) ve çapraz kontrol referansını (`docs/en/...`) baştan sona oku:
 1. Bölüm yapısını çıkar: başlık sayısı/seviyeleri, kod blokları, örnek veri blokları, yürütme yörüngesi (trace) blokları, tablolar, görseller, kaynakça sayısı.

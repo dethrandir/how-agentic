@@ -18,10 +18,11 @@ Bu proje **dosya tabanlı ve ajan-bağımsız** tasarlanmıştır. Limit, oturum
 | Çapraz model QA (düşmanca inceleme) | Çeviriyi yapan modelden **farklı aile** (tercihen Gemini 4 Neon) | Aynı ailenin kör noktalarını yakalamak için |
 | İnsan okuması & son onay | Kullanıcı (+ gerektiğinde ekip/arkadaşlar) | Tüm bölümler baştan sona okunur |
 
-### CLI Köprü Örnekleri
+### CLI Köprü Örnekleri ve Rol Sınırı
 Aktif ajan kendi oturumundan farklı bir modele ihtiyaç duyduğunda CLI üzerinden çağırabilir:
-- OpenAI modelleri (`opencode` üzerinden): `opencode run -m openai/gpt-6.2-sol "..."` (asla `opencode-go/...` kullanma)
+- OpenAI modelleri (`opencode` üzerinden): `opencode run --auto --archived -m openai/gpt-6.2-sol "..."` (asla `opencode-go/...` kullanma)
 - Gemini 4 Neon (`agy` üzerinden): `agy --print --model <neon-model> "..."`
+- **Özyineleme yasağı (Çevirmen İşçi sınırı):** CLI üzerinden çağrılan çevirmen işçi yalnızca Faz 2'yi (hedef dosyayı çevir + kendi yapı kontrolünü yap + yeni/belirsiz terim raporu ver) tamamlayıp çıkar. Başka bir CLI/QA ajanı (`agy`, `opencode` vb.) başlatmaz ve `PROGRESS.md`/`GLOSSARY.md`/`site.json` dosyalarına dokunmaz. Faz 1 web terim araştırmasını ve Faz 3 QA'yı orkestratör yönetir.
 
 ## 3. Bölüm Yaşam Döngüsü (5 Aşama)
 
