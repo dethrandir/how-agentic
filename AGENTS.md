@@ -11,7 +11,8 @@ Bu dosya, hangi araçtan (`agy`, `opencode`, `claude`, `chatgpt`) veya hangi mod
 3. `translation/STYLE.md` — Ton, hitap, kip, kod/örnek veri/trace/görsel kuralları.
 4. `translation/GLOSSARY.md` — Kilitli terimler ve onay bekleyen adaylar.
 5. `translation/QUERIES.md` — Kullanıcı kararı bekleyen açık terim/cümle soruları.
-6. `.agents/skills/how-agentic-translate/SKILL.md` — Uygulama ve düşmanca QA kontrol listesi.
+6. `translation/SCHEDULE.md` — 5 haftalık çalışma takvimi (tarih/görev planı).
+7. `.agents/skills/how-agentic-translate/SKILL.md` — Uygulama ve düşmanca QA kontrol listesi.
 
 ## 2. Temel Kurallar (Özet)
 
