@@ -6,7 +6,7 @@ Kitabın ana metni kavramları ve tasarım kararlarının gerekçelerini açıkl
 
 Birinci bölümde ajan döngüsünü (Agent Loop) doğrudan Python ile yazıyoruz; böylece her model çağrısını ve her aracın çalıştırılmasını adım adım görebilirsiniz. 2. bölümden 4. bölüme kadar aynı döngüyü kullanıyor; araç yönetimini, bağlamın düzenlenmesini, bilgi erişimini ve bellek mekanizmalarını aşamalı olarak ekliyoruz. Her bölümün uygulaması eksiksizdir ve bağımlılıkları ayrı yapılandırılır. Böylece önceki bölümü çalıştırmadan istediğiniz bölümü kurup çalıştırabilirsiniz.
 
-Uygulamaya bölümün ana örneğini çalıştırarak başlamanızı öneririz. Modelin aldığı girdileri, gönderdiği araç isteklerini ve programın döndürdüğü sonuçları ana metinle karşılaştırın. Bölümdeki ayrıntılı deneylere geçtiğinizde, yönergeleri izleyerek her seferinde tek bir koşulu değiştirin ve sistemin davranışının buna bağlı olarak nasıl değiştiğini gözlemleyin.
+Uygulamaya bölümün ana örneğini çalıştırarak başlamanızı öneririz. Modelin aldığı girdileri, gönderdiği araç isteklerini ve programın döndürdüğü sonuçları ana metinle karşılaştırın. Bölümdeki ayrıntılı deneylere geçtiğinizde, yönergeleri izleyerek her seferinde tek bir koşulu değiştirin ve sistemin davranışının buna bağlı olarak nasıl değiştiğini gözlemleyin. Kodun nasıl çalıştığını önce görsel olarak anlamak isterseniz topluluğun katkısıyla hazırlanan [çevrimiçi etkileşimli demoyu](https://liu567may.github.io/How-Agentic-Companion/) ([eşlik eden depo](https://github.com/Liu567MAY/How-Agentic-Companion)) kullanarak tarayıcınızda her adımın verilerini kaynak kodla karşılaştırabilirsiniz.
 
 ## Çalıştırmadan Önce
 

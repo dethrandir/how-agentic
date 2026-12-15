@@ -69,6 +69,7 @@ Kitabın metni ile uygulama kodları ayrı düzenlenmiştir. Her bölüm için g
 
 - **Yerel ortamda çalıştırma**: İlgili bölümün dizinindeki `README.md` dosyasını izleyerek ortamı yapılandırabilirsiniz. Bölüm harici dosya veya veri gerektiriyorsa [`resources/下载与放置.md`](resources/下载与放置.md) dosyasındaki adımları izleyip ortak kaynak paketini bir kez indirerek yerine yerleştirmeniz yeterli. Aynı paketi birden çok bölümde kullanabilirsiniz.
 - **Bulutta çalıştırma (GPU gerektiren bölümler için önerilir)**: [AutoDL topluluk imajını](https://www.autodl.art/i/datawhalechina/how-agentic/how-agentic-lab-v1.0.1) doğrudan kullanabilirsiniz. İmaj, CPU/API ortamını, 5., 8. ve 9. bölümler için GPU ortamlarını ve ortak kaynak paketini hazır olarak içerir. Başlatma ve kullanım adımları [AutoDL Ortam Rehberi](deployment/autodl/README.md) sayfasında yer alır. AMD Radeon Cloud'a (W7900D 48GB container'ı ve her gün ücretsiz çevrimiçi Token Factory modelleri) kaydolma, kredi kullanımı ve herkese açık şablonları çalıştırma adımları için [AMD Hesaplama Desteği](deployment/amd/README_EN.md) sayfasına bakabilirsiniz.
+- **Topluluk öğrenme aracı**: Topluluk üyelerinin bakımını üstlendiği bu görsel öğrenme aracı, ortam yapılandırması gerektirmez. [Çevrimiçi etkileşimli demoyu](https://liu567may.github.io/How-Agentic-Companion/) açarak kod çalıştırmadan ajanın yürütme sürecini tarayıcınızda adım adım yeniden oynatabilir, her adımın verilerini kaynak kodla karşılaştırabilirsiniz. Projeye [eşlik eden depodan](https://github.com/Liu567MAY/How-Agentic-Companion) ulaşabilirsiniz.
 
 ### PDF Sürümünü İndirme
 
@@ -97,6 +98,10 @@ Sürekli gelişen bu açık kaynaklı el kitabına tüm okurları katkıda bulun
 - Kendi makalenizi tanıtmak, yeniden uyguladığınız bir yöntemi paylaşmak veya henüz ele alınmamış bir araştırma alanı açmak isterseniz [içeriğe katkı önerisi](https://github.com/datawhalechina/how-agentic/issues/new?template=03-co-creation.yml) gönderebilirsiniz. İkinci kısmı birlikte zenginleştirelim!
 
 İçerik gönderme kuralları ve katkı yolları için [İkinci Kısım Rehberi](docs/tr/part02/introduction.md) ve [Katkı Rehberi](CONTRIBUTING.md) sayfalarına bakabilirsiniz.
+
+### 🌍 Çeviriler
+
+- 🇹🇷 **Türkçe** — [Çeviri sürüyor](https://github.com/datawhalechina/how-agentic/issues/15)
 
 ### Özel Teşekkür
 
