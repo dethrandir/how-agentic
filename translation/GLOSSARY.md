@@ -44,7 +44,10 @@ Sözlük bölüm bölüm ilerledikçe büyür. Yalnızca **Kilitli Terimler** ba
 | 上下文工程 / context engineering | bağlam mühendisliği | İlk geçişte: `bağlam mühendisliği (Context Engineering)` |
 | 记忆 / memory | bellek | "hafıza" değil; kısa/uzun süreli bellek, bellek sistemi |
 | 工作流 / workflow | iş akışı | |
-| 运行程序 / runner program | yürütücü program | Ch.1'deki yürütücü aktör (`harness` kararıyla hizalanacak) |
+| 运行程序 / runner program | yürütücü program | Somut program; `Agent Harness` terimi programı ve onu destekleyen bileşenleri birlikte kapsar. |
+| 智能体运行系统 / Agent Harness · Harness | yürütücü katman | İlk geçişte `yürütücü katman (Agent Harness)`. |
+| 运行轨迹 / execution trajectory | yürütme yörüngesi | Ajanın bir görev boyunca gerçekleştirdiği adımlar ve bunların sonuçları. İngilizce referans Bölüm 1'de `execution trace` kullanır. |
+| 轨迹 / trajectory | yörünge | Bölüm 8'de pekiştirmeli öğrenme bağlamında (`τ`). Gözlemlenebilirlik anlamındaki `trace` için **iz** kullanılır. |
 | 会话 / session | oturum | |
 | 指令 / instruction | talimat | |
 | 检索 / retrieval | erişim / arama | Bağlama göre: anlamsal arama (`语义检索`), bilgi erişimi |
@@ -69,7 +72,4 @@ Sözlük bölüm bölüm ilerledikçe büyür. Yalnızca **Kilitli Terimler** ba
 
 Bu terimler henüz kilitlenmemiştir; karar defteri için bkz. `translation/QUERIES.md`.
 
-| Kaynak (中文 / EN) | Aday Seçenekler | Durum |
-|---|---|---|
-| `harness` / `Agent Harness` | `harness` (İngilizce) vs. `ajan altyapısı` / `yürütücü katman` / `yürütücü program (harness)` | Karar bekliyor (`Q-001`) |
-| `运行轨迹` / `execution trajectory` | `yürütme yörüngesi` vs. `yürütme izi` vs. `çalışma yörüngesi` vs. `trajectory` | Karar bekliyor (`Q-002`) |
+*Şu anda onay bekleyen aday yok.*

@@ -32,7 +32,7 @@ Bu skill iki farklı rolde çalışır; görev prompt'una göre hangi rolde oldu
 ## Faz 1 — Analiz ve Ön Tarama (Orkestratör)
 
 Hedef bölümü (`docs/zh/...`) ve çapraz kontrol referansını (`docs/en/...`) baştan sona oku:
-1. Bölüm yapısını çıkar: başlık sayısı/seviyeleri, kod blokları, örnek veri blokları, yürütme yörüngesi (trace) blokları, tablolar, görseller, kaynakça sayısı.
+1. Bölüm yapısını çıkar: başlık sayısı/seviyeleri, kod blokları, örnek veri blokları, yürütme yörüngesi örnekleri, tablolar, görseller, kaynakça sayısı.
 2. `GLOSSARY.md` içinde **olmayan** veya kulağa yabancı gelen teknik terimleri listele.
 3. Alışılmadık/yeni terimler için **web araştırması** yap (Türkçe AI/yazılım literatüründe yerleşmiş karşılıkları kontrol et).
 4. Kritik yeni terimleri veya açık soruları `translation/QUERIES.md` ve `translation/GLOSSARY.md` (Aday bölümü) içine yaz; çeviriye geçmeden kullanıcı onayı gerekiyorsa sor.

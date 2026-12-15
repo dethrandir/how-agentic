@@ -41,7 +41,7 @@ Yapay zekâ araçlarıyla öğrenmek artık en kolay ve en verimli yol. Öyleyse
 | Bölüm | Temel içerik | Uygulama |
 | --- | --- | --- |
 | [Bölüm 1: Ajanları Anlamak](docs/tr/part01/chapter01.md) | Modelin, araçların ve geri bildirimin sürekli işleyen bir ajan döngüsünü (Agent Loop) nasıl oluşturduğunu inceleyip sıfırdan bir seyahat asistanı geliştiriyoruz. | [Seyahat Asistanına Başlangıç](code/chapter01/README.md) |
-| [Bölüm 2: Araçlar ve Yürütme](docs/tr/part01/chapter02.md) | Agent Harness ve hata sonrası toparlanma mekanizmalarını tasarlıyor; yerel araçları, MCP (Model Context Protocol) ve Agent Skills bileşenlerini sisteme bağlayıp gerektiğinde yüklüyoruz. | [Araçlar ve Eklentiler](code/chapter02/README.md) |
+| [Bölüm 2: Araçlar ve Yürütme](docs/tr/part01/chapter02.md) | Yürütücü katmanı (Agent Harness) ve hata sonrası toparlanma mekanizmalarını tasarlıyor; yerel araçları, MCP (Model Context Protocol) ve Agent Skills bileşenlerini sisteme bağlayıp gerektiğinde yüklüyoruz. | [Araçlar ve Eklentiler](code/chapter02/README.md) |
 | [Bölüm 3: Bağlamı Anlamak](docs/tr/part01/chapter03.md) | Birden çok etkileşim turuna yayılan görev durumunu ve girdi bütçesini yönetiyor, sıkıştırılmış bağlamdan kaynak metne geri dönüyoruz. KV cache ve prefix cache'in nasıl yeniden kullanıldığını inceliyoruz. | [Bağlam Yönetimi](code/chapter03/README.md) |
 | [Bölüm 4: Bilgi ve Bellek](docs/tr/part01/chapter04.md) | RAG ile hibrit arama (hybrid retrieval) ve yeniden sıralamayı (reranking), oturumlar arası tercih belleğiyle birleştiriyoruz. Böylece yanıtların dayandığı kaynakları izleyebiliyor ve tercihleri güncelleyebiliyoruz. | [Arama ve Bellek](code/chapter04/README.md) |
 
@@ -84,7 +84,7 @@ Bu projede temel ilkeleri mühendislik uygulamalarıyla birlikte ele alıyoruz. 
 
 Kitap iki kısımdan oluşuyor.
 
-- <strong>I. Kısım: Ajanların Temelleri.</strong> Adım adım geliştirdiğimiz bir seyahat asistanı üzerinden ajan döngüsü, Agent Harness ve araç entegrasyonu, bağlam yönetimi, cache'i yeniden kullanma, RAG ve bellek gibi temel mekanizmaları sıfırdan ele alıyoruz. Böylece ajan sistemlerini anlamak ve tasarlamak için sağlam bir temel kuruyoruz.
+- <strong>I. Kısım: Ajanların Temelleri.</strong> Adım adım geliştirdiğimiz bir seyahat asistanı üzerinden ajan döngüsü, yürütücü katman ve araç entegrasyonu, bağlam yönetimi, cache'i yeniden kullanma, RAG ve bellek gibi temel mekanizmaları sıfırdan ele alıyoruz. Böylece ajan sistemlerini anlamak ve tasarlamak için sağlam bir temel kuruyoruz.
 - <strong>II. Kısım: Konu Bazında Tasarım ve Uygulama.</strong> Güncel altı konuya odaklanıyoruz: bellek, çok ajanlı iş birliği, kendi kendine evrim, Agentic RL, bedenlenmiş ajanlar ve Agent Infra. Her konu için baştan sona bir proje ve adım adım deneyler sunuyoruz. Böylece güncel ajan uygulamalarının nasıl tasarlandığını görebilir, bu uygulamaları yeniden geliştirmeyi deneyebilir ve sistem tasarımındaki ödünleşimleri değerlendirme becerisi kazanabilirsiniz.
 
 Uygulamalar için kitabın çalıştırılabilir kodlarının tamamını `code/` dizininde sunuyoruz; bulutta kullanabileceğiniz imajları da hazırladık. Ortamı yapılandırırken, kaynak kodu anlamaya çalışırken veya hataları giderirken yapay zekâ araçlarından doğrudan yararlanmanızı öneriyoruz. Bu açık kaynaklı el kitabı gelişmeye devam ediyor. Sorularınızı GitHub'da bir Issue açarak iletebilir, görüş ve iyileştirmelerinizi PR yoluyla paylaşarak projeye katkıda bulunabilirsiniz.

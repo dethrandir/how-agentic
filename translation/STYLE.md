@@ -24,7 +24,7 @@ Bu belge tüm bölümler için bağlayıcıdır. Kural değişikliği yalnızca 
 |---|---|---|
 | Çalıştırılabilir kod blokları (`.py`, shell, JSON şema kodu vb.) | **Dokunulmaz (bayt bayt korunur)** | Kod içindeki yorumlar, string'ler ve hata mesajları dahil (`docs/en/` ile aynı çizgi). |
 | Örnek belge / veri blokları (`A.md`, `B.md` gibi metin örnekleri) | **Türkçeye çevrilir** | Okuyucunun bölümü takip edebilmesi için anlamlı veri içerikleridir. |
-| Yürütme yörüngesi (trace) blokları ve araç argümanları (`query="..."`) | **Türkçeye çevrilir** | Etiketler (`Kullanıcı görevi`, `Araç isteği`, `Araç sonucu`, `Yanıt özeti`), özetler ve `query="..."` gibi parametre değerleri konsept anlatımı olduğu için Türkçeleştirilir; dosya adları (`A.md`) ve fonksiyon/araç adları (`search_web`, `read_document`) korunur. |
+| Yürütme yörüngesi örnekleri ve araç argümanları (`query="..."`) | **Türkçeye çevrilir** | Etiketler (`Kullanıcı görevi`, `Araç isteği`, `Araç sonucu`, `Yanıt özeti`), özetler ve `query="..."` gibi parametre değerleri konsept anlatımı olduğu için Türkçeleştirilir; dosya adları (`A.md`) ve fonksiyon/araç adları (`search_web`, `read_document`) korunur. Gözlemlenebilirlik bağlamında ayrı bir teknik terim olan `trace` için **iz** kullanılır. |
 | Yer, şehir, müze, kişi adları (örn. Hangzhou, Zhejiang İl Müzesi) | **Orijinal kalır** | Kültürel yerelleştirme yapılmaz; kitap bağlamı korunur. |
 | Kaynakça künyeleri (`[1] RUSSELL S, ...`) | **Dokunulmaz** | Akademik künye biçimi aynen korunur. |
 
