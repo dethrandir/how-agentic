@@ -18,6 +18,7 @@ Bu dosya, hangi araçtan (`agy`, `opencode`, `claude`, `chatgpt`) veya hangi mod
 
 - **Branch disiplini:** Tüm çeviri ve yönetim çalışmaları `tr-work` branch'inde yapılır. `main` branch'i `upstream/main`'in temiz aynası olarak korunur.
 - **Upstream PR temizliği:** `AGENTS.md`, `CLAUDE.md`, `.agents/` ve `translation/` dosyaları **hiçbir zaman** `datawhalechina/how-agentic` upstream PR'larına dahil edilmez. Upstream PR'ı açılacaksa `main`'den temiz bir PR branch'i oluşturulur ve yalnızca kitabın kendi dosyaları (`README_TR.md`, `docs/tr/`, `site.json`, gerekiyorsa `tools/` yaması) aktarılır.
+- **`code/` dokunulmazlığı:** `code/` dizini tüm dil sürümleri (`zh`, `en`, `tr`) arasında ortaktır; çeviri çalışmalarında `code/` içindeki dosyalara (`A.md`, `B.md`, `.py` vb.) **asla dokunulmaz**.
 - **Kaynak hiyerarşisi:** Ana kaynak `docs/zh/` (Çince orijinal). `docs/en/` yalnızca çapraz kontrol ve anlam teyidi için referanstır.
 - **Tek kaynak kuralı:** Çevirinin tek gerçek kaynağı repodaki Markdown dosyalarıdır (`docs/tr/`, `README_TR.md`). Okuma kolaylığı için üretilen Google Doc veya önizleme dosyaları tek yönlüdür; düzeltmeler her zaman doğrudan Markdown'a işlenir.
 - **Onaysız karar yok:** Yeni/tartışmalı terimleri, büyük üslup değişikliklerini veya sözlük kilitlerini kullanıcıyla konuşmadan kesinleşmiş gibi işleme; `translation/QUERIES.md` dosyasına seçenekleriyle kaydet.

@@ -22,7 +22,7 @@ Bu belge tüm bölümler için bağlayıcıdır. Kural değişikliği yalnızca 
 
 | İçerik Türü | Kural | Açıklama |
 |---|---|---|
-| Çalıştırılabilir kod blokları (`.py`, shell, JSON şema kodu vb.) | **Dokunulmaz (bayt bayt korunur)** | Kod içindeki yorumlar, string'ler ve hata mesajları dahil (`docs/en/` ile aynı çizgi). |
+| Çalıştırılabilir kod blokları (`.py`, shell, JSON şema kodu vb.) | **Kod ve string'ler dokunulmaz; `#` yorumları Türkçe** | `docs/en/` standardıyla aynı: kod satırları, hata mesajları ve string literalleri `code/` ile birebir korunur; yalnızca Markdown kod bloğu içindeki `#` yorum satırları Türkçeleştirilir. `code/` dizinindeki gerçek dosyalara **asla dokunulmaz**. |
 | Örnek belge / veri blokları (`A.md`, `B.md` gibi metin örnekleri) | **Türkçeye çevrilir** | Okuyucunun bölümü takip edebilmesi için anlamlı veri içerikleridir. |
 | Yürütme yörüngesi örnekleri ve araç argümanları (`query="..."`) | **Türkçeye çevrilir** | Etiketler (`Kullanıcı görevi`, `Araç isteği`, `Araç sonucu`, `Yanıt özeti`), özetler ve `query="..."` gibi parametre değerleri konsept anlatımı olduğu için Türkçeleştirilir; dosya adları (`A.md`) ve fonksiyon/araç adları (`search_web`, `read_document`) korunur. Gözlemlenebilirlik bağlamında ayrı bir teknik terim olan `trace` için **iz** kullanılır. |
 | Yer, şehir, müze, kişi adları (örn. Hangzhou, Zhejiang İl Müzesi) | **Orijinal kalır** | Kültürel yerelleştirme yapılmaz; kitap bağlamı korunur. |
@@ -46,3 +46,4 @@ Bu belge tüm bölümler için bağlayıcıdır. Kural değişikliği yalnızca 
 - Kip kayması: `依然规定了` → "belirlemeye **devam eder**" yerine "yine **belirler**".
 - Ağır isimleştirme: "... karar vermeye katılmasıdır" yerine "... belirlenmesinde rol almasıdır".
 - Bağlam dışı sözlük dayatması: genel bağlamda "seçim politikası" yerine **seçim stratejisi** (`politika` yalnızca Ch.8 RL bağlamında).
+- `yürütme` yığılması: Çekirdek sabit terimler (`Araçlar ve Yürütme`, `yürütücü katman`, `yürütücü program`, `yürütme ortamı`, `yürütme yörüngesi`) dışında düz `运行` (*run*) ve `执行` (*execute*) fiil/tamlamalarında doğal Türkçe (`çalışma`, `çalıştırma`, `çalışma döngüsü`, `çalışma kaydı`, `aracı çalıştırmak`) kullanılır.

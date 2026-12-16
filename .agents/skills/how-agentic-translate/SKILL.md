@@ -44,7 +44,7 @@ Hedef bölümü (`docs/zh/...`) ve çapraz kontrol referansını (`docs/en/...`)
 - **Sözleşme:**
   - `STYLE.md` kurallarını eksiksiz uygula (`docs/zh` ana kaynak, `docs/en` çapraz kontrol; anlatıda "biz", okura "siz", doğal akademik kip "yapalım"; abartı/ekleme yok).
   - `GLOSSARY.md` Kilitli Terimler tablosuna uy; bağlam notlarını (örn. `strateji` vs. Ch.8 `politika`) ihlal etme.
-  - Çalıştırılabilir kod bloklarına (`.py`, hata mesajları, kod string'leri) ve kaynakça künyelerine **bayt bayt dokunma**.
+  - Çalıştırılabilir kod bloklarındaki kod satırlarına, string literallerine ve kaynakça künyelerine **dokunma**; yalnızca Markdown kod bloğu içindeki `#` yorum satırlarını Türkçeleştir (`docs/en` standardı). `code/` dizinindeki gerçek dosyalara **asla dokunma**.
   - Örnek veri bloklarını (`A.md`, `B.md`) ve yürütme yörüngesi parametrelerini (`query="..."`) Türkçeleştir; yer/müze adlarını orijinal bırak.
   - Görsel yollarını `zh/` olarak koru; tüm `![alt metin]` ve şekil altyazılarını Türkçeleştir.
   - Emin olunmayan cümleleri veya sözlük dışı yeni terimleri gizleme — `translation/QUERIES.md`'ye raporla.

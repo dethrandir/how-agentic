@@ -27,6 +27,8 @@ Sözlük bölüm bölüm ilerledikçe büyür. Yalnızca **Kilitli Terimler** ba
 |---|---|---|
 | 智能体 / agent | ajan | "etmen" değil |
 | 智能体循环 / agent loop | ajan döngüsü | İlk geçişte: `ajan döngüsü (Agent Loop)` |
+| 运行循环 / execution loop | çalışma döngüsü | Genel döngü anlatımında (`Agent Loop` bağlamında `ajan döngüsü`) |
+| 运行记录 / execution log | çalışma kaydı | |
 | 智能体系统 / agent system | ajan sistemi | |
 | 环境 / environment | ortam | |
 | 感知 / perception | algılama | |
@@ -47,6 +49,8 @@ Sözlük bölüm bölüm ilerledikçe büyür. Yalnızca **Kilitli Terimler** ba
 | 运行程序 / runner program | yürütücü program | Somut program; `Agent Harness` terimi programı ve onu destekleyen bileşenleri birlikte kapsar. |
 | 智能体运行系统 / Agent Harness · Harness | yürütücü katman | İlk geçişte `yürütücü katman (Agent Harness)`. |
 | 运行轨迹 / execution trajectory | yürütme yörüngesi | Ajanın bir görev boyunca gerçekleştirdiği adımlar ve bunların sonuçları. İngilizce referans Bölüm 1'de `execution trace` kullanır. |
+| 执行环境 / execution environment | yürütme ortamı | Araçların işlem yapabilmek için ihtiyaç duyduğu dosyalar, programlar ve dış hizmetler (`Q-004`). |
+| 自主性 / autonomy | otonomi | Sıfat olarak **otonom** (örn. `otonom ajan`, `yarı otonom`). `Q-003`. |
 | 轨迹 / trajectory | yörünge | Bölüm 8'de pekiştirmeli öğrenme bağlamında (`τ`). Gözlemlenebilirlik anlamındaki `trace` için **iz** kullanılır. |
 | 会话 / session | oturum | |
 | 指令 / instruction | talimat | |
@@ -72,4 +76,6 @@ Sözlük bölüm bölüm ilerledikçe büyür. Yalnızca **Kilitli Terimler** ba
 
 Bu terimler henüz kilitlenmemiştir; karar defteri için bkz. `translation/QUERIES.md`.
 
-*Şu anda onay bekleyen aday yok.*
+| Kaynak (中文 / EN) | Öneri / Not | Durum |
+|---|---|---|
+| 取舍 / trade-off | Ch.1'de `ödün`, `README_TR.md`'de `ödünleşim` | Not alındı (`Q-005`, gerekirse sonradan sorgulanabilir) |

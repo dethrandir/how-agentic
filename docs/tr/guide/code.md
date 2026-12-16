@@ -8,6 +8,8 @@ Birinci bölümde ajan döngüsünü (Agent Loop) doğrudan Python ile yazıyoru
 
 Uygulamaya bölümün ana örneğini çalıştırarak başlamanızı öneririz. Modelin aldığı girdileri, gönderdiği araç isteklerini ve programın döndürdüğü sonuçları ana metinle karşılaştırın. Bölümdeki ayrıntılı deneylere geçtiğinizde, yönergeleri izleyerek her seferinde tek bir koşulu değiştirin ve sistemin davranışının buna bağlı olarak nasıl değiştiğini gözlemleyin. Kodun nasıl çalıştığını önce görsel olarak anlamak isterseniz topluluğun katkısıyla hazırlanan [çevrimiçi etkileşimli demoyu](https://liu567may.github.io/How-Agentic-Companion/) ([eşlik eden depo](https://github.com/Liu567MAY/How-Agentic-Companion)) kullanarak tarayıcınızda her adımın verilerini kaynak kodla karşılaştırabilirsiniz.
 
+> **Dil notu:** `code/` dizini tüm dil sürümleri (Çince, İngilizce ve Türkçe) arasında ortaktır. Bu yüzden örnek kodu çalıştırdığınızda örnek belgeler (`A.md`, `B.md`), hata mesajları ve model çıktısı özgün Çince hâliyle görünür; kitap metnindeki örnek içerikler, kod yorumları ve yürütme yörüngesi okuma kolaylığı için Türkçeleştirilmiştir. Deneyi yerel kopyanızda Türkçe çıktıyla denemek isterseniz `TASK` metnine `"Yanıtı Türkçe yaz."` ifadesini ekleyebilirsiniz.
+
 ## Çalıştırmadan Önce
 
 Temel Python örnekleri varsayılan olarak Python 3.13 kullanır. Her bölüm için ayrı bir ortam hazırlanır. Model eğitimi ve robot simülasyonu gibi özel deneylerde ilgili rehberde belirtilen sürümleri ve bağımlılıkları kullanın. Windows, macOS ve Linux arasındaki uygulama farkları da her bölümün rehberinde açıklanır.

@@ -6,7 +6,9 @@
 
 ## Açık Sorular
 
-*Şu anda açık soru yok.*
+### Q-005 — `取舍` / `trade-off` (düşük öncelikli not)
+- **Bağlam:** `README_TR.md`'de **ödünleşim**, Bölüm 1.4.2 başlığında (`Otonominin Kapsamı ve Getirdiği Ödünler`) **ödün** kullanıldı.
+- **Durum (16 Aralık 2026):** Kullanıcı Bölüm 1'de **ödün** olarak kalmasını tercih etti; gerekirse ekip/editör gözden geçirmesinde tüm kitap genelinde tekrar değerlendirilebilir.
 
 ---
 
@@ -33,3 +35,13 @@
   3. **yürütme akışı** — doğal ama `iş akışı` (`workflow`) ile karışabilir.
 - **Web araştırması (15 Aralık 2026):** [Google ADK](https://google.github.io/adk-docs/evaluate/#evaluate-trajectory-and-tool-use) `trajectory`yi ajanın izlediği adımlar dizisi olarak tanımlıyor. [LangSmith](https://www.langchain.com/blog/langsmith-trajectories-tracing) `trajectory` ile ajanın etkileşim ve eylemlerinin zaman sıralı görünümünü, `trace` ile zamanlama ve iç içe çağrıları da içeren ayrıntılı yürütme kaydını kastediyor. [Microsoft Learn Türkçe](https://learn.microsoft.com/tr-tr/Azure/foundry/observability/how-to/azure-developer-cli-evaluation) `traces` için **izler** diyor. Taranan Türkçe kaynaklarda ajan bağlamındaki `execution trajectory` için yerleşik tek bir karşılık bulunmadı.
 - **Karar (15 Aralık 2026, kullanıcı onayı):** 1. bölümde **yürütme yörüngesi**; tanımda «ajanın görev boyunca gerçekleştirdiği adımlar ve bunların sonuçları» ile somutlaştırılır. [8. bölümde](../docs/zh/part02/chapter08.md) eğitim için örneklenen **yörünge** (`trajectory`, τ) ile Çince kaynaktaki terim bağı korunur. Kaynak `trace`yi ayrı bir gözlemlenebilirlik terimi olarak kullandığında **iz** kullanılır.
+
+### Q-003 — `自主性` / `autonomy`
+- **Bağlam:** Bölüm 1.4.2'de ajanın verilen hedef ve sınırlar içinde kendi kararını alıp uygulayabilmesi.
+- **Web araştırması (16 Aralık 2026):** Akademik metinlerde **özerklik**, yazılım/AI mühendisliğinde ise **otonomi / otonom** (*otonom ajan*, *otonomi seviyesi*) baskın ve kitap boyunca (özellikle Ch.6–9) tek kökten tutarlı.
+- **Karar (16 Aralık 2026, kullanıcı onayı):** **otonomi** (sıfat: **otonom**). Bölüm 1.4.2 güncellendi ve `GLOSSARY.md`'ye kilitlendi.
+
+### Q-004 — `执行环境` / `execution environment`
+- **Bağlam:** Bölüm 1.5.1'de araçların işlem yapabilmek için ihtiyaç duyduğu dosyalar, programlar ve dış hizmetler.
+- **Web araştırması (16 Aralık 2026):** TDK bilişim terimleri ve Microsoft Learn Türkçe yerelleştirmelerinde **yürütme ortamı** en keskin teknik karşılık (`çalışma ortamı` geliştirme ortamıyla karışabiliyor).
+- **Karar (16 Aralık 2026, kullanıcı onayı):** **yürütme ortamı** kilitlendi; buna karşılık düz `运行` (*run*) ve `execute` fiillerinde doğal Türkçe (`çalışma`, `çalıştırma`, `çalışma döngüsü`, `çalışma kaydı`) kullanılmasına karar verildi.

@@ -1,9 +1,9 @@
 # Çeviri İlerleme Takibi (PROGRESS.md)
 
 **Aktif Branch:** `tr-work`  
-**Sıradaki Birim:** `chapter01` — Ajanları Anlamak (`docs/tr/part01/chapter01.md`); ön tarama 16 Aralık Çarşamba. Giriş Paketi kapandı.\
-**Upstream Issue:** [datawhalechina/how-agentic#15](https://github.com/datawhalechina/how-agentic/issues/15) (açık, yanıt bekleniyor)  
-**Son Upstream Senkronu:** `upstream/main` (`aeb2757`)
+**Aktif Birim:** `chapter01` — Ajanları Anlamak (`docs/tr/part01/chapter01.md`); kullanıcı okuması ve revizyonu tamamlandı (`2026-12-16`), ekip/arkadaş incelemesi sonrası ilk upstream PR'a hazır.  
+**Upstream Issue:** [datawhalechina/how-agentic#15](https://github.com/datawhalechina/how-agentic/issues/15) (`jjyaoao` doğrudan ana repoya PR'ı onayladı, çok dilli okuyucu menüsü yayında)  
+**Son Upstream Senkronu:** `upstream/main` (`5926145`)
 
 ## Durum Kodları
 
@@ -21,7 +21,7 @@
 | 1 | `project` | Project Overview | `README.md` | `README_EN.md` | `README_TR.md` | `tamamlandi` | Dry-run + C1–C7 QA + insan onayı tamam (`2026-12-14`) |
 | 2 | `preface` | Preface | `docs/zh/preface.md` | `docs/en/preface.md` | `docs/tr/preface.md` | `tamamlandi` | Yapı kontrolü, Gemini Neon C1–C7 denetimi ve son okuma onayı tamam (`2026-12-15`) |
 | 3 | `code` | Companion Code | `code/README.md` | `docs/en/guide/code.md` | `docs/tr/guide/code.md` | `tamamlandi` | Yapı ve bağlantı kontrolleri, Gemini Neon C1–C7 denetimi ve son okuma onayı tamam (`2026-12-15`) |
-| 4 | `chapter01` | Ch. 1 Understanding Agents | `docs/zh/part01/chapter01.md` | `docs/en/part01/chapter01.md` | `docs/tr/part01/chapter01.md` | `bekliyor` | Eski deneme `~/how-agentic-tr/` altında arşiv |
+| 4 | `chapter01` | Ch. 1 Understanding Agents | `docs/zh/part01/chapter01.md` | `docs/en/part01/chapter01.md` | `docs/tr/part01/chapter01.md` | `insan-okuma` | Kullanıcı okuması, `Q-003`/`Q-004`, `yürütme/çalışma` ve `#` yorum revizyonları tamam (`2026-12-16`); ekip incelemesi & ilk PR bekleniyor |
 | 5 | `chapter02` | Ch. 2 Tools and Execution | `docs/zh/part01/chapter02.md` | `docs/en/part01/chapter02.md` | `docs/tr/part01/chapter02.md` | `bekliyor` | |
 | 6 | `chapter03` | Ch. 3 Understanding Context | `docs/zh/part01/chapter03.md` | `docs/en/part01/chapter03.md` | `docs/tr/part01/chapter03.md` | `bekliyor` | |
 | 7 | `chapter04` | Ch. 4 Knowledge and Memory | `docs/zh/part01/chapter04.md` | `docs/en/part01/chapter04.md` | `docs/tr/part01/chapter04.md` | `bekliyor` | |
